@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title> rock paper scissors </title>
+    <style>
+        .game {
+            text-align: center;
+
+        }
+
+        .title {
+            font-weight: bold;
+            font-size: larger;
+
+        }
+
+        .button {
+            margin: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="game">
+        <p class="title">
+            rock paper scissors game
+        </p>
+        <button class="button" onclick="playGame('rock');">
+            rock
+        </button>
+        <button class="button" onclick="playGame('paper');">
+            paper
+        </button>
+        <button class="button" onclick="playGame('scissors');">
+            scissors
+        </button>
+
+    </div>
+
+    <script>
+        function playGame(playerMove) {
+            const computerMove = pickcomputersMove();
+
+            if (computerMove === playerMove) {
+                alert('draw');
+            } else if (playerMove === 'rock') {
+                if (computerMove === 'paper') {
+                    alert('you lost');
+                } else if (computerMove === 'scissors') {
+                    alert('you won!');
+                }
+            } else if (playerMove === 'paper') {
+                if (computerMove === 'rock') {
+                    alert('you won!');
+                } else if (computerMove === 'scissors') {
+                    alert('you lost');
+                }
+            } else if (playerMove === 'scissors') {
+                if (computerMove === 'rock') {
+                    alert('you lost');
+                } else if (computerMove === 'paper') {
+                    alert('you won!');
+                }
+            }
+        }
+
+        function pickcomputersMove() {
+            let computersMove = '';
+
+            let number = Math.random();
+
+            if (0 <= number && number <= 1 / 3) {
+                computersMove = 'rock';
+            }
+            else if (number > 1 / 3 && number <= 2 / 3) {
+                computersMove = 'paper';
+            }
+            else if (number > 2 / 3 && number <= 1) {
+                computersMove = 'scissors';
+            }
+            return computersMove;
+        }
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        Cart Shopping
+
+    </title>
+    <style>
+        .title {
+            font-size: large;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+        }
+    </style>
+</head>
+
+<body>
+    <p class="title">
+        Cart Quantity
+    </p>
+    <button onclick="console.log(`Cart Quantity : ${cartvariable}`)">
+        Show Quantity
+
+    </button>
+    <button onclick="cartvariable = cartvariable + 1;
+    console.log(`Cart Quantity : ${cartvariable}`)">
+        Add to cart
+    </button>
+    <button onclick="cartvariable = cartvariable + 2;
+    console.log(`Cart Quantity : ${cartvariable}`)">
+        +2
+    </button>
+    <button onclick="cartvariable = cartvariable + 3;
+    console.log(`Cart Quantity : ${cartvariable}`)">
+        +3
+    </button>
+    <button onclick="cartvariable = 0;
+    console.log(`Cart Quantity : ${cartvariable}`)">
+        Reset Cart
+    </button>
+
+
+
+    <script>
+        let cartvariable = 0;
+        console.log(typeof cartvariable);
+
+    </script>
+</body>
+
+</html>

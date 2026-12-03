@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <style>
+        .subscribe-button {
+            border: none;
+            background-color: black;
+            color: white;
+            padding: 10px 15px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: background-color 0.25s ease, color 0.25s ease, transform 0.1s ease;
+        }
+
+        .subscribe-button:active {
+            /* Slight press-down effect while clicking */
+            transform: scale(0.94);
+        }
+
+        .is-subscribed {
+            background-color: rgb(240, 240, 240);
+            color: black;
+        }
+    </style>
+    <title>
+        DOM
+    </title>
+</head>
+
+<body>
+    <button onclick="
+    subscribe()
+    " class="js-subscribe-button subscribe-button">
+        subscribe
+    </button>
+    <script>
+        function subscribe() {
+            const buttonElement = document.querySelector('.js-subscribe-button');
+
+            if (buttonElement.innerText === 'subscribe') {
+                document.querySelector('.js-subscribe-button').innerText = 'subscribed';
+                buttonElement.classList.add('is-subscribed');
+            }
+            else {
+                document.querySelector('.js-subscribe-button').innerText = 'subscribe';
+                buttonElement.classList.remove('is-subscribed');
+            }
+        }
+
+    </script>
+</body>
+
+</html>
