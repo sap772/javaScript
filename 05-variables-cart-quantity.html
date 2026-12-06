@@ -19,31 +19,54 @@
     <p class="title">
         Cart Quantity
     </p>
-    <button onclick="console.log(`Cart Quantity : ${cartvariable}`)">
+    <p class="showCart">
+
+    </p>
+    <button onclick="console.log(`Cart Quantity : ${cartvariable}`); showCart();">
         Show Quantity
 
     </button>
     <button onclick="cartvariable = cartvariable + 1;
-    console.log(`Cart Quantity : ${cartvariable}`)">
+    console.log(`Cart Quantity : ${cartvariable}`);
+    showCart();">
         Add to cart
     </button>
     <button onclick="cartvariable = cartvariable + 2;
-    console.log(`Cart Quantity : ${cartvariable}`)">
+    console.log(`Cart Quantity : ${cartvariable}`)
+    showCart();">
         +2
     </button>
     <button onclick="cartvariable = cartvariable + 3;
-    console.log(`Cart Quantity : ${cartvariable}`)">
+    console.log(`Cart Quantity : ${cartvariable}`);
+    showCart();">
         +3
     </button>
     <button onclick="cartvariable = 0;
-    console.log(`Cart Quantity : ${cartvariable}`)">
+    console.log(`Cart Quantity : ${cartvariable}`);
+    showCart();">
         Reset Cart
     </button>
+
+    <button class="remove1" onclick="if(cartvariable > 0){
+        cartvariable = cartvariable - 1;
+        showCart();
+    }else{
+        cartEmpty();
+    } "> remove from cart </button>
 
 
 
     <script>
+
+
         let cartvariable = 0;
+        function showCart() {
+            document.querySelector('.showCart').innerText = `$${cartvariable}`;
+
+        }
+        function cartEmpty() {
+            document.querySelector('.showCart').innerText = 'Cart is empty';
+        }
         console.log(typeof cartvariable);
 
     </script>

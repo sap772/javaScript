@@ -33,7 +33,50 @@
     </p>
     <button onclick="resetScore();"> reset </button>
 
+
+
+    <p>Amazon shipping calculator</p>
+    <p>Orders under $40 =+ $10 shipping.</p>
+    <p>Orders over $40 = FREE shipping.</p>
+
+    <input class="inputbox" placeholder="Cost of order" onkeydown="checkEnterButton(event.key)" ;
+        onkeyup="showInput(value)">
+    <p class="showInput"></p>
+    <button onclick="calculate()"> calculate </button>
+
+    <p class="after-tax"></p>
+
     <script>
+
+        function checkEnterButton(input) {
+            if (input === 'Enter') {
+                calculate();
+            }
+        }
+
+        function showInput(input) {
+
+            document.querySelector('.showInput').innerText = `${input}`;
+
+        }
+
+
+        function calculate() {
+            let insideElement = document.querySelector('.inputbox');
+            let numberGiven = Number(insideElement.value);
+            if (numberGiven < 40) {
+                numberGiven = numberGiven + 10;
+            }
+
+            document.querySelector('.after-tax').innerText = `\$${numberGiven}`;
+        }
+
+
+
+
+
+
+        /////////////////////////////////////////////
 
         function resetScore() {
             score = {

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+</head>
+
+<body>
+    <button onclick="toPrint('1')"> 1 </button>
+    <button onclick="toPrint('2')"> 2 </button>
+    <button onclick="toPrint('3')"> 3 </button>
+    <button onclick="toPrint('+')"> + </button>
+
+    <p class="output"> </p>
+
+    <button onclick="toPrint(0)"> reset text</button>
+    <script>
+
+        function toPrint(input) {
+            if (input === 0) {
+                localStorage.removeItem('string');
+                document.querySelector('.output').innerText = '';
+                return;
+            }
+            let concatString = localStorage.getItem('string') || '';
+
+            concatString = concatString + input;
+            document.querySelector('.output').innerText = concatString;
+            localStorage.setItem('string', concatString);
+
+
+        }
+    </script>
+</body>
+
+</html>
