@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title> shopping cart</title>
+    <style>
+        .inputbox {
+            padding: 10px 20px;
+            border-radius: 20px;
+            border: 2px solid black;
+        }
+
+        .calc-button {
+            padding: 10px 15px;
+            background-color: rgb(127, 182, 127);
+            color: black;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <input class="inputbox" placeholder="Cost of product" onkeydown="if(event.key === 'Enter'){
+        calculate_value();
+    }">
+
+    <button class="calc-button" onclick="calculate_value()"> calculate </button>
+    <p class="error"></p>
+
+    <script>
+        function calculate_value() {
+            let variable1 = document.querySelector('.inputbox').value;
+            if (Number(variable1) < 0) {
+                document.querySelector('.error').innerText = 'Error : This value is less than 0';
+            }
+            else {
+                document.querySelector('.error').innerText = '';
+            }
+        }
+    </script>
+</body>
+
+</html>

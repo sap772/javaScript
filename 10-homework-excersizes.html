@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <style>
+        .on-off-button-feature {
+            background-color: rgb(215, 210, 210);
+            color: black;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: 0.2s;
+
+        }
+
+        .button-is-on {
+            background-color: black;
+            color: rgb(215, 210, 210);
+
+        }
+    </style>
+</head>
+
+<body>
+    <button class="on-off-button-feature" onclick=" turnoff_on_button(this);">Gaming </button>
+    <button class="on-off-button-feature" onclick="turnoff_on_button(this);">Music </button>
+    <button class="on-off-button-feature" onclick="turnoff_on_button(this);">Tech </button>
+
+
+    <script>
+
+        function turnoff_on_button(refbutton1) {
+            if (refbutton1.classList.contains('button-is-on')) {
+                refbutton1.classList.remove('button-is-on');
+            }
+            else {
+                turnoff_prev_button();
+                refbutton1.classList.add('button-is-on');
+            }
+        }
+
+        function turnoff_prev_button() {
+            const prevButton = document.querySelector('.button-is-on')
+            if (prevButton) {
+                prevButton.classList.remove('button-is-on');
+            }
+        }
+
+    </script>
+</body>
+
+</html>

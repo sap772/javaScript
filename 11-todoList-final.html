@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title> ARRAYS,LOOPS and TODO LIST</title>
+    <link rel="stylesheet" href="styles/11-todoList-final.css">
+</head>
+
+<body>
+
+    <p> Todo List practice 2</p>
+
+
+    <div class="todo-input-grid">
+
+
+
+        <input class="todo" placeholder="todo name" onkeydown="if(event.key === 'Enter'){
+        pushToArray();
+        displayTodoElements();
+    }">
+
+        <input type="Date" class="dueDate">
+        <button class="add-button" onclick="pushToArray();
+    displayTodoElements();"> Add </button>
+    </div>
+
+    <div class="displayTodo todo-grid"></div>
+
+
+    <script src="scripts/11-todoList-final.js"></script>
+</body>
+
+</html>

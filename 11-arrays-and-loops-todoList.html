@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title> ARRAYS,LOOPS and TODO LIST</title>
+</head>
+
+<body>
+
+    <p> Todo List practice 2</p>
+
+    <input class="todo" placeholder="todo name" onkeydown="if(event.key === 'Enter'){
+        pushToArray();
+        displayTodoElements();
+    }">
+    <button onclick="pushToArray();
+    displayTodoElements();"> Add </button>
+
+    <div class="displayTodo"></div>
+
+    <script src="scripts/11-script-for-todo.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,32 @@
+body {
+    background-color: rgb(25, 25, 25);
+    color: white;
+    font-family: Arial;
+}
+
+.move-icon {
+    height: 50px;
+}
+
+.move-button {
+    background-color: transparent;
+    height: 120px;
+    width: 120px;
+    border-radius: 60px;
+    border: 1px solid white;
+    cursor: pointer;
+
+}
+
+.result-image {
+    background-color: transparent;
+    height: 60px;
+    width: 60px;
+}
+
+.result {
+    size: 25px;
+    font-family: arial;
+    font-weight: bold;
+    margin-top: 50px;
+}
